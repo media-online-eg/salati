@@ -584,3 +584,7 @@ h1,h2,h3{color:#0B3B2C}
 .numr{unicode-bidi:isolate;display:inline-block;white-space:nowrap}
 .dhikr-text{white-space:pre-line}
 .surah-note{font-size:.85rem;color:#6B7A72;margin:6px 0 0}
+.qr-box{margin:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.qr-box img{width:150px;height:auto;border:1px solid #DCE9E2;border-radius:12px;background:#fff;padding:6px}
+.qr-box figcaption{font-size:.82rem;color:var(--muted);max-width:190px;line-height:1.6}
+@media (max-width:640px){.qr-box img{width:130px}}
