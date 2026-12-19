@@ -1,11 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "1.3.5",
+  "versionCode": 29,
+  "versionName": "1.3.6",
   "releaseDate": "2026-12-19",
-  "sizeBytes": 13082292,
+  "sizeBytes": 13083818,
   "minSdk": 23,
   "fileName": "salati.apk",
   "downloadUrl": "https://github.com/media-online-eg/salati/releases/latest/download/salati.apk",
   "mirrorUrl": "https://drive.google.com/file/d/1UspBeQyUVqMtcIlIUpaxdRz_VZibo-1F/view",
-  "notes": "تحديث المحتوى بقى من غير تنزيل نسخة جديدة: الأذكار وأسماء الله والقُرّاء وخلفيات شاشة الأذان بتيجي من الموقع وبتتخزن على الجهاز. التطبيق شغال بدون نت زي ما هو."
+  "notes": "• شاشة تحديث جديدة توضح الجديد في كل إصدار سطر سطر قبل ما تنزّل.\n• سطر مختصر تحت زر التحديث يبيّن أهم تغيير قبل ما تنزّل.\n• إصلاحات صغيرة في السرعة."
 }
