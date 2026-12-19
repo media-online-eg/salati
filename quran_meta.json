@@ -1,0 +1,954 @@
+{
+ "surahs": [
+  {
+   "n": 1,
+   "name": "الفاتحة",
+   "type": "مكية",
+   "ayahs": 7,
+   "basmala": false
+  },
+  {
+   "n": 2,
+   "name": "البقرة",
+   "type": "مدنية",
+   "ayahs": 286,
+   "basmala": true
+  },
+  {
+   "n": 3,
+   "name": "آل عمران",
+   "type": "مدنية",
+   "ayahs": 200,
+   "basmala": true
+  },
+  {
+   "n": 4,
+   "name": "النساء",
+   "type": "مدنية",
+   "ayahs": 176,
+   "basmala": true
+  },
+  {
+   "n": 5,
+   "name": "المائدة",
+   "type": "مدنية",
+   "ayahs": 120,
+   "basmala": true
+  },
+  {
+   "n": 6,
+   "name": "الأنعام",
+   "type": "مكية",
+   "ayahs": 165,
+   "basmala": true
+  },
+  {
+   "n": 7,
+   "name": "الأعراف",
+   "type": "مكية",
+   "ayahs": 206,
+   "basmala": true
+  },
+  {
+   "n": 8,
+   "name": "الأنفال",
+   "type": "مدنية",
+   "ayahs": 75,
+   "basmala": true
+  },
+  {
+   "n": 9,
+   "name": "التوبة",
+   "type": "مدنية",
+   "ayahs": 129,
+   "basmala": false
+  },
+  {
+   "n": 10,
+   "name": "يونس",
+   "type": "مكية",
+   "ayahs": 109,
+   "basmala": true
+  },
+  {
+   "n": 11,
+   "name": "هود",
+   "type": "مكية",
+   "ayahs": 123,
+   "basmala": true
+  },
+  {
+   "n": 12,
+   "name": "يوسف",
+   "type": "مكية",
+   "ayahs": 111,
+   "basmala": true
+  },
+  {
+   "n": 13,
+   "name": "الرعد",
+   "type": "مدنية",
+   "ayahs": 43,
+   "basmala": true
+  },
+  {
+   "n": 14,
+   "name": "إبراهيم",
+   "type": "مكية",
+   "ayahs": 52,
+   "basmala": true
+  },
+  {
+   "n": 15,
+   "name": "الحجر",
+   "type": "مكية",
+   "ayahs": 99,
+   "basmala": true
+  },
+  {
+   "n": 16,
+   "name": "النحل",
+   "type": "مكية",
+   "ayahs": 128,
+   "basmala": true
+  },
+  {
+   "n": 17,
+   "name": "الإسراء",
+   "type": "مكية",
+   "ayahs": 111,
+   "basmala": true
+  },
+  {
+   "n": 18,
+   "name": "الكهف",
+   "type": "مكية",
+   "ayahs": 110,
+   "basmala": true
+  },
+  {
+   "n": 19,
+   "name": "مريم",
+   "type": "مكية",
+   "ayahs": 98,
+   "basmala": true
+  },
+  {
+   "n": 20,
+   "name": "طه",
+   "type": "مكية",
+   "ayahs": 135,
+   "basmala": true
+  },
+  {
+   "n": 21,
+   "name": "الأنبياء",
+   "type": "مكية",
+   "ayahs": 112,
+   "basmala": true
+  },
+  {
+   "n": 22,
+   "name": "الحج",
+   "type": "مدنية",
+   "ayahs": 78,
+   "basmala": true
+  },
+  {
+   "n": 23,
+   "name": "المؤمنون",
+   "type": "مكية",
+   "ayahs": 118,
+   "basmala": true
+  },
+  {
+   "n": 24,
+   "name": "النور",
+   "type": "مدنية",
+   "ayahs": 64,
+   "basmala": true
+  },
+  {
+   "n": 25,
+   "name": "الفرقان",
+   "type": "مكية",
+   "ayahs": 77,
+   "basmala": true
+  },
+  {
+   "n": 26,
+   "name": "الشعراء",
+   "type": "مكية",
+   "ayahs": 227,
+   "basmala": true
+  },
+  {
+   "n": 27,
+   "name": "النمل",
+   "type": "مكية",
+   "ayahs": 93,
+   "basmala": true
+  },
+  {
+   "n": 28,
+   "name": "القصص",
+   "type": "مكية",
+   "ayahs": 88,
+   "basmala": true
+  },
+  {
+   "n": 29,
+   "name": "العنكبوت",
+   "type": "مكية",
+   "ayahs": 69,
+   "basmala": true
+  },
+  {
+   "n": 30,
+   "name": "الروم",
+   "type": "مكية",
+   "ayahs": 60,
+   "basmala": true
+  },
+  {
+   "n": 31,
+   "name": "لقمان",
+   "type": "مكية",
+   "ayahs": 34,
+   "basmala": true
+  },
+  {
+   "n": 32,
+   "name": "السجدة",
+   "type": "مكية",
+   "ayahs": 30,
+   "basmala": true
+  },
+  {
+   "n": 33,
+   "name": "الأحزاب",
+   "type": "مدنية",
+   "ayahs": 73,
+   "basmala": true
+  },
+  {
+   "n": 34,
+   "name": "سبأ",
+   "type": "مكية",
+   "ayahs": 54,
+   "basmala": true
+  },
+  {
+   "n": 35,
+   "name": "فاطر",
+   "type": "مكية",
+   "ayahs": 45,
+   "basmala": true
+  },
+  {
+   "n": 36,
+   "name": "يس",
+   "type": "مكية",
+   "ayahs": 83,
+   "basmala": true
+  },
+  {
+   "n": 37,
+   "name": "الصافات",
+   "type": "مكية",
+   "ayahs": 182,
+   "basmala": true
+  },
+  {
+   "n": 38,
+   "name": "ص",
+   "type": "مكية",
+   "ayahs": 88,
+   "basmala": true
+  },
+  {
+   "n": 39,
+   "name": "الزمر",
+   "type": "مكية",
+   "ayahs": 75,
+   "basmala": true
+  },
+  {
+   "n": 40,
+   "name": "غافر",
+   "type": "مكية",
+   "ayahs": 85,
+   "basmala": true
+  },
+  {
+   "n": 41,
+   "name": "فصلت",
+   "type": "مكية",
+   "ayahs": 54,
+   "basmala": true
+  },
+  {
+   "n": 42,
+   "name": "الشورى",
+   "type": "مكية",
+   "ayahs": 53,
+   "basmala": true
+  },
+  {
+   "n": 43,
+   "name": "الزخرف",
+   "type": "مكية",
+   "ayahs": 89,
+   "basmala": true
+  },
+  {
+   "n": 44,
+   "name": "الدخان",
+   "type": "مكية",
+   "ayahs": 59,
+   "basmala": true
+  },
+  {
+   "n": 45,
+   "name": "الجاثية",
+   "type": "مكية",
+   "ayahs": 37,
+   "basmala": true
+  },
+  {
+   "n": 46,
+   "name": "الأحقاف",
+   "type": "مكية",
+   "ayahs": 35,
+   "basmala": true
+  },
+  {
+   "n": 47,
+   "name": "محمد",
+   "type": "مدنية",
+   "ayahs": 38,
+   "basmala": true
+  },
+  {
+   "n": 48,
+   "name": "الفتح",
+   "type": "مدنية",
+   "ayahs": 29,
+   "basmala": true
+  },
+  {
+   "n": 49,
+   "name": "الحجرات",
+   "type": "مدنية",
+   "ayahs": 18,
+   "basmala": true
+  },
+  {
+   "n": 50,
+   "name": "ق",
+   "type": "مكية",
+   "ayahs": 45,
+   "basmala": true
+  },
+  {
+   "n": 51,
+   "name": "الذاريات",
+   "type": "مكية",
+   "ayahs": 60,
+   "basmala": true
+  },
+  {
+   "n": 52,
+   "name": "الطور",
+   "type": "مكية",
+   "ayahs": 49,
+   "basmala": true
+  },
+  {
+   "n": 53,
+   "name": "النجم",
+   "type": "مكية",
+   "ayahs": 62,
+   "basmala": true
+  },
+  {
+   "n": 54,
+   "name": "القمر",
+   "type": "مكية",
+   "ayahs": 55,
+   "basmala": true
+  },
+  {
+   "n": 55,
+   "name": "الرحمن",
+   "type": "مدنية",
+   "ayahs": 78,
+   "basmala": true
+  },
+  {
+   "n": 56,
+   "name": "الواقعة",
+   "type": "مكية",
+   "ayahs": 96,
+   "basmala": true
+  },
+  {
+   "n": 57,
+   "name": "الحديد",
+   "type": "مدنية",
+   "ayahs": 29,
+   "basmala": true
+  },
+  {
+   "n": 58,
+   "name": "المجادلة",
+   "type": "مدنية",
+   "ayahs": 22,
+   "basmala": true
+  },
+  {
+   "n": 59,
+   "name": "الحشر",
+   "type": "مدنية",
+   "ayahs": 24,
+   "basmala": true
+  },
+  {
+   "n": 60,
+   "name": "الممتحنة",
+   "type": "مدنية",
+   "ayahs": 13,
+   "basmala": true
+  },
+  {
+   "n": 61,
+   "name": "الصف",
+   "type": "مدنية",
+   "ayahs": 14,
+   "basmala": true
+  },
+  {
+   "n": 62,
+   "name": "الجمعة",
+   "type": "مدنية",
+   "ayahs": 11,
+   "basmala": true
+  },
+  {
+   "n": 63,
+   "name": "المنافقون",
+   "type": "مدنية",
+   "ayahs": 11,
+   "basmala": true
+  },
+  {
+   "n": 64,
+   "name": "التغابن",
+   "type": "مدنية",
+   "ayahs": 18,
+   "basmala": true
+  },
+  {
+   "n": 65,
+   "name": "الطلاق",
+   "type": "مدنية",
+   "ayahs": 12,
+   "basmala": true
+  },
+  {
+   "n": 66,
+   "name": "التحريم",
+   "type": "مدنية",
+   "ayahs": 12,
+   "basmala": true
+  },
+  {
+   "n": 67,
+   "name": "الملك",
+   "type": "مكية",
+   "ayahs": 30,
+   "basmala": true
+  },
+  {
+   "n": 68,
+   "name": "القلم",
+   "type": "مكية",
+   "ayahs": 52,
+   "basmala": true
+  },
+  {
+   "n": 69,
+   "name": "الحاقة",
+   "type": "مكية",
+   "ayahs": 52,
+   "basmala": true
+  },
+  {
+   "n": 70,
+   "name": "المعارج",
+   "type": "مكية",
+   "ayahs": 44,
+   "basmala": true
+  },
+  {
+   "n": 71,
+   "name": "نوح",
+   "type": "مكية",
+   "ayahs": 28,
+   "basmala": true
+  },
+  {
+   "n": 72,
+   "name": "الجن",
+   "type": "مكية",
+   "ayahs": 28,
+   "basmala": true
+  },
+  {
+   "n": 73,
+   "name": "المزمل",
+   "type": "مكية",
+   "ayahs": 20,
+   "basmala": true
+  },
+  {
+   "n": 74,
+   "name": "المدثر",
+   "type": "مكية",
+   "ayahs": 56,
+   "basmala": true
+  },
+  {
+   "n": 75,
+   "name": "القيامة",
+   "type": "مكية",
+   "ayahs": 40,
+   "basmala": true
+  },
+  {
+   "n": 76,
+   "name": "الإنسان",
+   "type": "مدنية",
+   "ayahs": 31,
+   "basmala": true
+  },
+  {
+   "n": 77,
+   "name": "المرسلات",
+   "type": "مكية",
+   "ayahs": 50,
+   "basmala": true
+  },
+  {
+   "n": 78,
+   "name": "النبأ",
+   "type": "مكية",
+   "ayahs": 40,
+   "basmala": true
+  },
+  {
+   "n": 79,
+   "name": "النازعات",
+   "type": "مكية",
+   "ayahs": 46,
+   "basmala": true
+  },
+  {
+   "n": 80,
+   "name": "عبس",
+   "type": "مكية",
+   "ayahs": 42,
+   "basmala": true
+  },
+  {
+   "n": 81,
+   "name": "التكوير",
+   "type": "مكية",
+   "ayahs": 29,
+   "basmala": true
+  },
+  {
+   "n": 82,
+   "name": "الانفطار",
+   "type": "مكية",
+   "ayahs": 19,
+   "basmala": true
+  },
+  {
+   "n": 83,
+   "name": "المطففين",
+   "type": "مكية",
+   "ayahs": 36,
+   "basmala": true
+  },
+  {
+   "n": 84,
+   "name": "الانشقاق",
+   "type": "مكية",
+   "ayahs": 25,
+   "basmala": true
+  },
+  {
+   "n": 85,
+   "name": "البروج",
+   "type": "مكية",
+   "ayahs": 22,
+   "basmala": true
+  },
+  {
+   "n": 86,
+   "name": "الطارق",
+   "type": "مكية",
+   "ayahs": 17,
+   "basmala": true
+  },
+  {
+   "n": 87,
+   "name": "الأعلى",
+   "type": "مكية",
+   "ayahs": 19,
+   "basmala": true
+  },
+  {
+   "n": 88,
+   "name": "الغاشية",
+   "type": "مكية",
+   "ayahs": 26,
+   "basmala": true
+  },
+  {
+   "n": 89,
+   "name": "الفجر",
+   "type": "مكية",
+   "ayahs": 30,
+   "basmala": true
+  },
+  {
+   "n": 90,
+   "name": "البلد",
+   "type": "مكية",
+   "ayahs": 20,
+   "basmala": true
+  },
+  {
+   "n": 91,
+   "name": "الشمس",
+   "type": "مكية",
+   "ayahs": 15,
+   "basmala": true
+  },
+  {
+   "n": 92,
+   "name": "الليل",
+   "type": "مكية",
+   "ayahs": 21,
+   "basmala": true
+  },
+  {
+   "n": 93,
+   "name": "الضحى",
+   "type": "مكية",
+   "ayahs": 11,
+   "basmala": true
+  },
+  {
+   "n": 94,
+   "name": "الشرح",
+   "type": "مكية",
+   "ayahs": 8,
+   "basmala": true
+  },
+  {
+   "n": 95,
+   "name": "التين",
+   "type": "مكية",
+   "ayahs": 8,
+   "basmala": true
+  },
+  {
+   "n": 96,
+   "name": "العلق",
+   "type": "مكية",
+   "ayahs": 19,
+   "basmala": true
+  },
+  {
+   "n": 97,
+   "name": "القدر",
+   "type": "مكية",
+   "ayahs": 5,
+   "basmala": true
+  },
+  {
+   "n": 98,
+   "name": "البينة",
+   "type": "مدنية",
+   "ayahs": 8,
+   "basmala": true
+  },
+  {
+   "n": 99,
+   "name": "الزلزلة",
+   "type": "مدنية",
+   "ayahs": 8,
+   "basmala": true
+  },
+  {
+   "n": 100,
+   "name": "العاديات",
+   "type": "مكية",
+   "ayahs": 11,
+   "basmala": true
+  },
+  {
+   "n": 101,
+   "name": "القارعة",
+   "type": "مكية",
+   "ayahs": 11,
+   "basmala": true
+  },
+  {
+   "n": 102,
+   "name": "التكاثر",
+   "type": "مكية",
+   "ayahs": 8,
+   "basmala": true
+  },
+  {
+   "n": 103,
+   "name": "العصر",
+   "type": "مكية",
+   "ayahs": 3,
+   "basmala": true
+  },
+  {
+   "n": 104,
+   "name": "الهمزة",
+   "type": "مكية",
+   "ayahs": 9,
+   "basmala": true
+  },
+  {
+   "n": 105,
+   "name": "الفيل",
+   "type": "مكية",
+   "ayahs": 5,
+   "basmala": true
+  },
+  {
+   "n": 106,
+   "name": "قريش",
+   "type": "مكية",
+   "ayahs": 4,
+   "basmala": true
+  },
+  {
+   "n": 107,
+   "name": "الماعون",
+   "type": "مكية",
+   "ayahs": 7,
+   "basmala": true
+  },
+  {
+   "n": 108,
+   "name": "الكوثر",
+   "type": "مكية",
+   "ayahs": 3,
+   "basmala": true
+  },
+  {
+   "n": 109,
+   "name": "الكافرون",
+   "type": "مكية",
+   "ayahs": 6,
+   "basmala": true
+  },
+  {
+   "n": 110,
+   "name": "النصر",
+   "type": "مدنية",
+   "ayahs": 3,
+   "basmala": true
+  },
+  {
+   "n": 111,
+   "name": "المسد",
+   "type": "مكية",
+   "ayahs": 5,
+   "basmala": true
+  },
+  {
+   "n": 112,
+   "name": "الإخلاص",
+   "type": "مكية",
+   "ayahs": 4,
+   "basmala": true
+  },
+  {
+   "n": 113,
+   "name": "الفلق",
+   "type": "مكية",
+   "ayahs": 5,
+   "basmala": true
+  },
+  {
+   "n": 114,
+   "name": "الناس",
+   "type": "مكية",
+   "ayahs": 6,
+   "basmala": true
+  }
+ ],
+ "juzs": [
+  {
+   "n": 1,
+   "surah": 1,
+   "ayah": 1
+  },
+  {
+   "n": 2,
+   "surah": 2,
+   "ayah": 142
+  },
+  {
+   "n": 3,
+   "surah": 2,
+   "ayah": 253
+  },
+  {
+   "n": 4,
+   "surah": 3,
+   "ayah": 93
+  },
+  {
+   "n": 5,
+   "surah": 4,
+   "ayah": 24
+  },
+  {
+   "n": 6,
+   "surah": 4,
+   "ayah": 148
+  },
+  {
+   "n": 7,
+   "surah": 5,
+   "ayah": 82
+  },
+  {
+   "n": 8,
+   "surah": 6,
+   "ayah": 111
+  },
+  {
+   "n": 9,
+   "surah": 7,
+   "ayah": 88
+  },
+  {
+   "n": 10,
+   "surah": 8,
+   "ayah": 41
+  },
+  {
+   "n": 11,
+   "surah": 9,
+   "ayah": 93
+  },
+  {
+   "n": 12,
+   "surah": 11,
+   "ayah": 6
+  },
+  {
+   "n": 13,
+   "surah": 12,
+   "ayah": 53
+  },
+  {
+   "n": 14,
+   "surah": 15,
+   "ayah": 1
+  },
+  {
+   "n": 15,
+   "surah": 17,
+   "ayah": 1
+  },
+  {
+   "n": 16,
+   "surah": 18,
+   "ayah": 75
+  },
+  {
+   "n": 17,
+   "surah": 21,
+   "ayah": 1
+  },
+  {
+   "n": 18,
+   "surah": 23,
+   "ayah": 1
+  },
+  {
+   "n": 19,
+   "surah": 25,
+   "ayah": 21
+  },
+  {
+   "n": 20,
+   "surah": 27,
+   "ayah": 56
+  },
+  {
+   "n": 21,
+   "surah": 29,
+   "ayah": 46
+  },
+  {
+   "n": 22,
+   "surah": 33,
+   "ayah": 31
+  },
+  {
+   "n": 23,
+   "surah": 36,
+   "ayah": 28
+  },
+  {
+   "n": 24,
+   "surah": 39,
+   "ayah": 32
+  },
+  {
+   "n": 25,
+   "surah": 41,
+   "ayah": 47
+  },
+  {
+   "n": 26,
+   "surah": 46,
+   "ayah": 1
+  },
+  {
+   "n": 27,
+   "surah": 51,
+   "ayah": 31
+  },
+  {
+   "n": 28,
+   "surah": 58,
+   "ayah": 1
+  },
+  {
+   "n": 29,
+   "surah": 67,
+   "ayah": 1
+  },
+  {
+   "n": 30,
+   "surah": 78,
+   "ayah": 1
+  }
+ ]
+}
