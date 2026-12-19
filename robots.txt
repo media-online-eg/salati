@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://media-online-eg.github.io/salati/sitemap.xml
