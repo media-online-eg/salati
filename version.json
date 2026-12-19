@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.3.3",
+  "versionCode": 27,
+  "versionName": "1.3.4",
   "apkUrl": "https://github.com/media-online-eg/salati/releases/latest/download/salati.apk",
-  "notes": "تشغيل القرآن بقى مكمّل في الخلفية: تخرج من التطبيق أو تقفل الشاشة والصوت ماشي، مع إشعار فيه أزرار التشغيل والتنقل بين السور.",
+  "notes": "الإصدار 1.3.4 — تحديثات التطبيق.",
   "publishedAt": "2026-12-19"
 }
