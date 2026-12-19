@@ -333,3 +333,85 @@ p{margin:0 0 1em}
 @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 .skip{position:absolute;inset-inline-start:-9999px}
 .skip:focus{inset-inline-start:10px;top:10px;background:#fff;padding:8px 14px;border-radius:8px;z-index:300;color:#000}
+
+/* ===== الصفحة الرئيسية الجديدة ===== */
+.hero-home{text-align:center;padding:64px 0 56px}
+.hero-home h1{font-size:clamp(3rem,9vw,4.6rem);margin-bottom:10px}
+.dedication-big{
+  font-size:clamp(1.15rem,3vw,1.6rem);color:#F3ECDC;font-weight:700;
+  margin:0 auto 14px;max-width:34ch;line-height:1.7
+}
+.dedication-big strong{color:var(--gold)}
+.center-tag{margin:0 auto 26px;color:#C6D4CB;font-weight:600;text-align:center}
+.center-row{justify-content:center}
+.today-label{font-weight:700;color:var(--green-2)}
+
+.times-band{background:var(--cream);padding-top:34px}
+.times-card{
+  background:linear-gradient(165deg,#0E4634 0%,#0B3B2C 60%,#0A3325 100%);
+  border-radius:26px;padding:26px 24px 20px;color:#EFE9DA;
+  box-shadow:var(--shadow);border:1px solid rgba(216,182,115,.3);
+  max-width:880px;margin:0 auto
+}
+.times-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.gov-label{font-size:.9rem;color:#BFCEC5;font-weight:700}
+.gov-select{
+  appearance:none;background:rgba(216,182,115,.12);color:var(--gold);
+  border:1px solid rgba(216,182,115,.5);border-radius:12px;
+  padding:9px 14px;font-family:inherit;font-size:1rem;font-weight:700;min-width:150px
+}
+.gov-select option{background:#0B3B2C;color:#EFE9DA}
+.gov-note{font-size:.78rem;color:#9FB3A7;margin-inline-start:auto}
+
+.next-prayer{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;
+  background:rgba(216,182,115,.1);border:1px solid rgba(216,182,115,.35);
+  border-radius:18px;padding:14px 18px;margin-bottom:16px
+}
+.np-label{font-size:.78rem;color:var(--gold);font-weight:800;letter-spacing:.5px}
+.np-name{font-size:1.45rem;font-weight:800;color:#fff}
+.np-time{color:var(--gold);font-size:1.15rem;margin-inline-start:6px}
+.np-remain{font-size:.9rem;color:#C6D4CB}
+.np-gov{margin-inline-start:auto;font-size:.78rem;color:#9FB3A7}
+
+.times-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+@media(max-width:760px){.times-grid{grid-template-columns:repeat(3,1fr)}}
+.t-item{
+  background:rgba(255,255,255,.06);border:1px solid rgba(216,182,115,.18);
+  border-radius:14px;padding:12px 8px;text-align:center
+}
+.t-item .t-name{display:block;font-size:.8rem;color:#BFCEC5;margin-bottom:4px}
+.t-item .t-time{display:block;font-size:1.05rem;font-weight:800;color:#fff}
+.t-item.is-next{background:rgba(216,182,115,.18);border-color:var(--gold)}
+.t-item.is-next .t-time{color:var(--gold)}
+.times-foot{margin:16px 0 0;text-align:center;font-size:.9rem}
+.times-foot a{color:var(--gold)}
+
+/* صفحة كل المحافظات */
+.gov-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.gov-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.gov-grid{grid-template-columns:1fr}}
+.gov-card{
+  background:var(--white);border:1px solid var(--cream-2);border-radius:18px;
+  padding:18px 18px 12px;box-shadow:0 6px 18px rgba(7,35,26,.05)
+}
+.gov-card h3{margin:0 0 10px;font-size:1.05rem;color:var(--green)}
+.g-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dashed rgba(15,74,55,.12);font-size:.92rem}
+.g-row:first-of-type{border-top:0}
+.g-row span{color:var(--muted)}
+.g-row b{color:var(--green-2)}
+.note-line{max-width:760px;margin:26px auto 0;text-align:center;color:var(--muted);font-size:.88rem}
+
+/* قسم التطبيق */
+.dl-card{
+  display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  background:var(--white);border:1px solid rgba(196,154,74,.4);border-radius:24px;
+  padding:26px 28px;box-shadow:var(--shadow);max-width:900px;margin:0 auto
+}
+.dl-card h2{margin:0 0 8px;font-size:1.4rem;color:var(--green)}
+.dl-card p{margin:0 0 6px;color:var(--muted)}
+.dl-note{font-size:.88rem}
+.section.soft{background:#F2EBDC}
+.about-text{max-width:760px;margin:0 auto 30px;font-size:1.05rem;line-height:2;color:#3C4A43}
+.about-text p{margin:0 0 14px}
+.blog-link[hidden]{display:none}
