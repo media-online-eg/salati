@@ -520,3 +520,23 @@ p{margin:0 0 1em}
 .q-select{width:100%;max-width:100%}
 .quran-bar{max-width:100%}
 .mushaf{max-width:100%;overflow-x:hidden}
+
+/* --- استماع آية بآية --- */
+.q-stop{
+  font-family:inherit;font-size:.95rem;font-weight:800;cursor:pointer;
+  border-radius:12px;padding:11px 18px;border:1px solid #C9B98E;
+  background:#FFFDF8;color:#0B3B2C;flex:0 0 auto
+}
+.q-ayah-note{margin:-6px 0 16px;font-size:.86rem;color:#4A5A52;font-weight:600}
+.ayah{border-radius:10px;transition:background .15s}
+.ayah.is-playing{background:#FBF1D6;box-shadow:inset 0 0 0 1px #E7D6A8}
+.ayah-play{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;border:1px solid #D8C79B;
+  background:#FFFDF8;color:#0B3B2C;font-size:.66rem;line-height:1;
+  cursor:pointer;vertical-align:middle;margin:0 6px 6px 0;padding:0;font-family:inherit
+}
+.ayah-play:hover{background:#F3E7C6}
+.ayah-play.is-on{background:var(--green-2);border-color:var(--green-2);color:#fff}
+.mushaf.no-ayah .ayah-play{display:none}
+@media(max-width:560px){.ayah-play{width:22px;height:22px;font-size:.58rem;margin:0 4px 5px 0}}

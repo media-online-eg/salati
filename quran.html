@@ -41,7 +41,7 @@
   <div class="wrap">
     <p class="crumbs"><a href="index.html">الرئيسية</a> / المصحف الشريف</p>
     <h1>المصحف الشريف</h1>
-    <p>النص العثماني كاملًا بعلامات الوقف والسجدة، مع الاستماع لأشهر القرّاء.</p>
+    <p>النص العثماني كاملًا بعلامات الوقف والسجدة، مع الاستماع آية بآية لأشهر القرّاء.</p>
   </div>
 </section>
 
@@ -61,8 +61,10 @@
         <span>القارئ</span>
         <select id="reciterSel" class="q-select"></select>
       </label>
-      <button type="button" id="playBtn" class="q-play">استمع للسورة</button>
+      <button type="button" id="playBtn" class="q-play">استمع للسورة كاملة</button>
+      <button type="button" id="stopBtn" class="q-stop" hidden>إيقاف</button>
     </div>
+    <p class="q-ayah-note" id="ayahNote"></p>
 
     <div class="quran-audio" id="audioWrap" hidden>
       <audio id="qAudio" controls preload="none"></audio>
