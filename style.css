@@ -540,3 +540,34 @@ p{margin:0 0 1em}
 .ayah-play.is-on{background:var(--green-2);border-color:var(--green-2);color:#fff}
 .mushaf.no-ayah .ayah-play{display:none}
 @media(max-width:560px){.ayah-play{width:22px;height:22px;font-size:.58rem;margin:0 4px 5px 0}}
+/* ===== توحيد الأسلوب: مدرسة ميديا أون لاين ===== */
+/* تباين عالي: أسود على أبيض، والعناوين واللينكات واضحة */
+body{background:#FFFFFF;color:#111}
+:root{--text:#111;--muted:#46564E}
+.section{background:#FFFFFF}
+.section.soft{background:#F6F2E8}
+.page-head{background:linear-gradient(180deg,#0B3B2C 0%,#0A3325 100%)}
+.page-head p{color:#D6E2DA}
+main p, main li{color:#111}
+.dhikr,.mushaf,.quran-bar,.quran-audio,.cat-card,.feature,.card{background:#FFFFFF}
+.section-head h2,.page-head h1{letter-spacing:0}
+.section-head h2::after{
+  content:"";display:block;width:68px;height:3px;border-radius:2px;
+  background:var(--gold-2);margin:14px auto 0
+}
+.section-head p{color:var(--muted);font-size:1.02rem}
+main a:not(.cat-card):not(.q-play):not(.q-stop):not(.ayah-play):not(.btn):not(.dhikr-start):not(.dhikr-reset){
+  text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;
+  text-decoration-color:rgba(15,74,55,.55)
+}
+main a:not(.cat-card):not(.q-play):not(.q-stop):not(.ayah-play):not(.btn):hover{
+  text-decoration-color:var(--green-2);color:var(--green-2)
+}
+.crumbs a{color:#E8E1D2;text-decoration-color:rgba(216,182,115,.6)}
+.site-footer a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(216,182,115,.5)}
+.site-footer a:hover{color:var(--gold)}
+h1,h2,h3{color:#0B3B2C}
+.page-head h1{color:var(--gold)}
+.mushaf-head h2{color:#0B3B2C}
+.ayahs{color:#111}
+.loading,.q-audio-note,.q-ayah-note{color:var(--muted)}
