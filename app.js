@@ -87,3 +87,29 @@
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
+
+
+/* روابط بين المواقع — تُضاف لفوتر كل الصفحات */
+(function () {
+  "use strict";
+  function addCrossLinks() {
+    var cols = document.querySelectorAll("footer.site-footer .footer-grid > div");
+    if (!cols.length) return;
+    var target = null;
+    for (var i = 0; i < cols.length; i++) {
+      var h = cols[i].querySelector("h4");
+      if (h && h.textContent.trim() === "روابط") { target = cols[i]; break; }
+    }
+    if (!target) target = cols[1] || null;
+    if (!target || target.querySelector('a[href*="media-online-eg.github.io/media-online"]')) return;
+    [["https://media-online-eg.github.io/media-online/", "موقع ميديا أون لاين"],
+     ["https://bila-hudud.vercel.app/", "منصة تعليمية بلا حدود"]].forEach(function (it) {
+      var a = document.createElement("a");
+      a.href = it[0]; a.textContent = it[1];
+      a.target = "_blank"; a.rel = "noopener";
+      target.appendChild(a);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addCrossLinks);
+  else addCrossLinks();
+})();
