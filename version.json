@@ -1,7 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "1.3.25",
+  "versionCode": 51,
+  "versionName": "1.3.27",
   "apkUrl": "https://github.com/media-online-eg/salati/releases/latest/download/salati.apk",
-  "notes": "• إشعار الهلال بقى يظهر ١٥ دقيقة قبل الصلاة ويختفي بعدها — مفيش إشعار دائم.\n• إصلاح إن إعداد الأذان يرجع مقفول لوحده بعد إغلاق التطبيق.",
-  "publishedAt": "2026-12-23"
+  "notes": "دعاء بعد الأذان (اختياري من الإعدادات). تحديث التطبيق من جواه. إصلاح حفظ إعداد الأذان.",
+  "publishedAt": "2026-12-23",
+  "sizeBytes": 13205599,
+  "sha256": "2fb14060685bfa32c64bbeef93965221c3dadff7a9882db2dde6e9b8591f9e93"
 }
