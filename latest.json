@@ -1,12 +1,11 @@
 {
-  "versionCode": 52,
-  "versionName": "1.3.28",
-  "releaseDate": "2026-12-23",
-  "sizeBytes": 13205499,
+  "versionCode": 62,
+  "versionName": "1.3.38",
+  "releaseDate": "2026-12-24",
+  "sizeBytes": 13364049,
   "minSdk": 23,
   "fileName": "salati.apk",
   "downloadUrl": "https://github.com/media-online-eg/salati/releases/latest/download/salati.apk",
-  "mirrorUrl": "https://drive.google.com/file/d/1UspBeQyUVqMtcIlIUpaxdRz_VZibo-1F/view",
-  "notes": "كارت تسبيح واستغفار موحّد — العدادات على نص الحديث. إصلاحات.",
-  "sha256": "be0e63953b4215619e13ee58fc8393dae6e4c668664593266c8ec13993882ff3"
+  "notes": "الأذكار والأدعية كاملة: ١١١ بابًا و٤٦٦ نصًا بالتخريج والعدّاد — ووضوح أعلى في شاشة تشخيص الأذان.",
+  "sha256": "373ecb07dd2c0dfd25ef44284b716695e12bc4f621f63e172dc5494bab2bc6d3"
 }
